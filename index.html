@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Bottlebell: Home Strength Workouts</title>
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --card: #FFFFFF;
+      --text: #1F1B18;
+      --muted: #5F5750;
+      --accent: #A84A24;
+      --border: #E6DDD3;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 32px auto;
+      padding: 28px 24px 48px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+    h1 { font-size: 1.8rem; margin-top: 0; color: var(--text); }
+    h2 { font-size: 1.25rem; margin-top: 2rem; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    h3 { font-size: 1.05rem; margin-top: 1.25rem; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.94rem; }
+    th, td { text-align: left; padding: 10px 12px; border: 1px solid var(--border); vertical-align: top; }
+    th { background: #F5EFE7; }
+    a { color: var(--accent); }
+    code { background: #F4EFE9; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+    .note { background: #FDF6F0; border-left: 4px solid var(--accent); padding: 12px 14px; border-radius: 6px; margin: 16px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Bottlebell: Home Strength Workouts</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 17, 2026 &middot;
+      <strong>Last Updated:</strong> December 17, 2026<br />
+      <strong>Package Name:</strong> <code>com.vividcreations.bottlebell</code><br />
+      <strong>Developer / Data Controller:</strong> Vivid Creations<br />
+      <strong>Contact Email:</strong> <a href="mailto:vividcreations2024@gmail.com">vividcreations2024@gmail.com</a>
+    </p>
+
+    <h2>1. Overview &amp; Our Privacy Commitment</h2>
+    <p>Bottlebell ("the App", "we", "us", or "our") is built as a privacy-first, offline-capable home strength workout app:</p>
+    <ul>
+      <li><strong>No Account Required:</strong> You never need to create an account or give us your name, email address, or phone number.</li>
+      <li><strong>Local-First Storage:</strong> Your workout logs, streaks, plans, progression, and settings stay locally on your device. We do not operate a backend server that collects your personal fitness data.</li>
+      <li><strong>No Third-Party Analytics or Crash Trackers:</strong> Bottlebell does not include Firebase Analytics, Crashlytics, or third-party data brokers.</li>
+      <li><strong>Consent-Governed Advertising:</strong> Bottlebell uses <strong>Google AdMob</strong> for compact banner ads on non-workout screens (never during active workouts or onboarding), governed by <strong>Google User Messaging Platform (UMP)</strong> consent.</li>
+    </ul>
+
+    <h2>2. Information Stored Locally on Your Device</h2>
+    <p>All workout and preference data stays locally on your Android device:</p>
+    <ul>
+      <li><strong>Room Database (<code>bottlebell_local.db</code>):</strong> Workout logs (dates, durations, session types, moves completed, effort ratings), streaks, training plan progress, and strength progression tier.</li>
+      <li><strong>Jetpack DataStore (<code>bottlebell_preferences.preferences_pb</code>):</strong> Fitness goal, level, household items, Quiet Mode, Knee-Friendly Mode, timer/rest settings, theme, units, screen-awake, Reduce Motion, Voice Coach settings, optional daily reminder schedule, and temporary active-session recovery state.</li>
+      <li><strong>SharedPreferences (<code>bottlebell_ad_prefs</code>):</strong> Local ad frequency-cap timestamp only.</li>
+    </ul>
+    <p><strong>Android Auto Backup &amp; Device Transfer:</strong> Bottlebell enables Android Auto Backup (<code>allowBackup="true"</code>). Specifically, <code>bottlebell_local.db</code> and <code>bottlebell_preferences.preferences_pb</code> are included in Android Auto Backup and device-to-device transfer if enabled in your Android system settings (encrypted and controlled by Google under your Google Account; inaccessible to us). <code>bottlebell_ad_prefs</code> is excluded from backup.</p>
+
+    <h2>3. Third-Party Services (Google AdMob &amp; UMP)</h2>
+    <p>Bottlebell integrates <strong>Google Mobile Ads SDK (23.6.0 / AdMob)</strong>, which displays compact banner ads (using standard or adaptive sizing depending on screen width) on supported non-workout screens when online and when permitted by your consent status, and <strong>Google User Messaging Platform SDK (3.1.0 / UMP)</strong>:</p>
+    <ul>
+      <li>No ad request is sent until UMP confirms that ad requests are permitted under your consent status.</li>
+      <li>Active workouts (work, timed/rep-tempo, rest, paused, completion) and Onboarding are strictly ad-free.</li>
+      <li>In the final release manifest, Android Privacy Sandbox Attribution (<code>ACCESS_ADSERVICES_ATTRIBUTION</code>) and Topics (<code>ACCESS_ADSERVICES_TOPICS</code>) permissions and <code>AD_SERVICES_CONFIG</code> are removed, and <code>DELAY_APP_MEASUREMENT_INIT</code> is enabled.</li>
+      <li>Standard Advertising ID permissions (<code>AD_ID</code> and <code>ACCESS_ADSERVICES_AD_ID</code>) are included by the Google Mobile Ads SDK solely for consent-governed ad delivery and fraud prevention.</li>
+    </ul>
+    <p>Depending on your region and consent choices, Google AdMob and its partners may collect and process:</p>
+    <ul>
+      <li><strong>Device or Other Identifiers:</strong> Google Advertising ID (AAID) for personalized or non-personalized ads, frequency capping, and fraud prevention.</li>
+      <li><strong>Approximate Location:</strong> Coarse location inferred from IP address.</li>
+      <li><strong>App Activity &amp; Ad Interactions:</strong> Ad impressions, views, clicks, and ad-delivery diagnostics.</li>
+      <li><strong>Device Information:</strong> Device model, OS version, screen size, language, and network type.</li>
+    </ul>
+    <p>All external SDK traffic is encrypted in transit via HTTPS/TLS. Learn more at <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">How Google uses information from partner apps</a>.</p>
+
+    <h2>4. Permissions &amp; On-Device Features</h2>
+    <table>
+      <thead>
+        <tr><th>Permission / Feature</th><th>Purpose</th><th>Sent Off-Device?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>Used by Google UMP &amp; AdMob for consent and banner ads when online. Workouts work offline.</td><td>Google UMP / AdMob only (subject to consent)</td></tr>
+        <tr><td><code>AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code></td><td>Merged by Google Mobile Ads SDK for Advertising ID access (subject to UMP consent &amp; Android Ads settings).</td><td>Google AdMob only (subject to consent)</td></tr>
+        <tr><td><code>VIBRATE</code></td><td>Optional workout timer &amp; transition haptics.</td><td>No</td></tr>
+        <tr><td><code>POST_NOTIFICATIONS</code> (optional)</td><td>Requested only if you enable Workout Reminders in Settings.</td><td>No</td></tr>
+        <tr><td><code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code></td><td>Re-aligns local <code>AlarmManager</code> reminders after device restart/timezone change and supports AndroidX WorkManager / Google Play Services background tasks.</td><td>No</td></tr>
+        <tr><td>Android Text-to-Speech (<code>TTS_SERVICE</code>)</td><td>On-device spoken Voice Coach &amp; Form Guide cues. No microphone or recording.</td><td>No</td></tr>
+      </tbody>
+    </table>
+
+    <h2>5. Legal Bases &amp; Consent (EEA, UK &amp; Switzerland — GDPR / UK GDPR / FADP)</h2>
+    <ul>
+      <li><strong>Consent (Art. 6(1)(a) GDPR):</strong> Serving personalized ads and accessing device identifiers for advertising via Google AdMob and TCF v2.2 partners, collected through Google UMP.</li>
+      <li><strong>Legitimate Interests (Art. 6(1)(f) GDPR):</strong> Ad fraud prevention, security, and strictly necessary non-personalized ad delivery where permitted by law and your UMP choices.</li>
+    </ul>
+    <div class="note">
+      <strong>Manage or Withdraw Consent Anytime:</strong> Where regional privacy regulations require a consent entry point (as determined by Google UMP, such as in the EEA, UK, Switzerland, and applicable US states), an <strong>Ad Privacy Options</strong> button appears in <strong>Settings &rarr; Safety, Privacy &amp; About</strong> inside Bottlebell. You can also reset or delete your Advertising ID in <strong>Android Settings &rarr; Privacy &rarr; Ads</strong>.
+    </div>
+
+    <h2>6. Your Privacy Rights</h2>
+    <h3>EEA, UK &amp; Switzerland (GDPR / UK GDPR / FADP)</h3>
+    <p>You have the right to access, rectify, erase, restrict, or object to processing of your personal data, withdraw consent at any time, and lodge a complaint with your local Data Protection Authority (such as an EU Member State DPA, the UK ICO, or the Swiss FDPIC).</p>
+    <h3>California &amp; US State Residents (CCPA / CPRA &amp; State Laws)</h3>
+    <p>You have the right to know what categories of personal information are collected or shared (device identifiers, coarse IP-based location, diagnostics, and ad interaction data via Google AdMob), request deletion, opt out of cross-context behavioral advertising via in-app <strong>Ad Privacy Options</strong> (where shown) or Android's Advertising ID controls, and receive non-discriminatory treatment. Vivid Creations does not directly sell your personal information.</p>
+    <h3>International Transfers</h3>
+    <p>Google may process advertising and consent data on servers outside your country (including the United States) using approved safeguards such as the EU-US / UK / Swiss Data Privacy Frameworks and Standard Contractual Clauses.</p>
+
+    <h2>7. Data Retention &amp; Deletion</h2>
+    <p>Local workout history and preferences remain on your device until you clear App Storage in Android Settings or uninstall Bottlebell. Data processed by Google AdMob is retained according to <a href="https://policies.google.com/technologies/retention" rel="noopener noreferrer">Google's Retention Policies</a>.</p>
+
+    <h2>8. Children's Privacy</h2>
+    <p>Bottlebell is intended for a general audience and is not designed or directed toward children under 13. We do not knowingly collect personal information from children. Where applicable laws impose additional requirements for users under a higher age, we follow those requirements. If you believe a child has provided personal information through third-party advertising services in connection with the App, please contact us at <a href="mailto:vividcreations2024@gmail.com">vividcreations2024@gmail.com</a>.</p>
+
+    <h2>9. Security</h2>
+    <p>All workout data stays locally on your device, and cleartext network traffic is disabled (<code>usesCleartextTraffic="false"</code>) so all Google UMP/AdMob communications use HTTPS/TLS.</p>
+
+    <h2>10. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy as the App or legal requirements evolve. Material updates will be reflected by updating the "Last Updated" date at the top of this page.</p>
+
+    <h2>11. Contact Us</h2>
+    <p>For privacy questions or requests, contact:<br />
+      <strong>Vivid Creations</strong><br />
+      Email: <a href="mailto:vividcreations2024@gmail.com">vividcreations2024@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
